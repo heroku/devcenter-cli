@@ -91,5 +91,13 @@
     "tsx": "^4.21.0",
     "typescript": "^5.4.0",
     "vitest": "^5.0.5"
+  },
+  "overrides": {
+    "@oclif/core": {
+      "minimatch": "^11.0.10"
+    },
+    "@typescript-eslint/typescript-estree": {
+      "minimatch": "^11.0.10"
+    }
   }
 }
