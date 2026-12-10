@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.10](https://github.com/heroku/devcenter-cli/compare/plugin-devcenter-v2.0.9...plugin-devcenter-v2.0.10) (2026-12-10)
+
+
+### Dependencies
+
+* bump cross-spawn from 7.0.6 to 7.1.2 ([#158](https://github.com/heroku/devcenter-cli/issues/158)) ([a392506](https://github.com/heroku/devcenter-cli/commit/a3925066a108e67328f3b2eb4f2db0d549107896))
+* bump ws from 8.21.3 to 8.23.1 ([#157](https://github.com/heroku/devcenter-cli/issues/157)) ([11df81c](https://github.com/heroku/devcenter-cli/commit/11df81c89ce956f636c38db4df834af67a6035d9))
+* override minimatch and glob to patched majors (security) ([#160](https://github.com/heroku/devcenter-cli/issues/160)) ([e687224](https://github.com/heroku/devcenter-cli/commit/e68722478c3ca13b14713228122ef4eb1aa51c8a))
+
 ## [2.0.9](https://github.com/heroku/devcenter-cli/compare/plugin-devcenter-v2.0.8...plugin-devcenter-v2.0.9) (2026-10-29)
 
 
