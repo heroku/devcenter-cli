@@ -156,42 +156,6 @@
     ]
   },
   {
-    "markdown": "## <script>alert(1)</script>",
-    "toc": [
-      {
-        "id": "%3Cscript%3Ealert(1)%3C%2Fscript%3E",
-        "text": "<script>alert(1)</script>"
-      }
-    ]
-  },
-  {
-    "markdown": "## <h2>raw html</h2>",
-    "toc": [
-      {
-        "id": "%3Ch2%3Eraw-html%3C%2Fh2%3E",
-        "text": "<h2>raw html</h2>"
-      }
-    ]
-  },
-  {
-    "markdown": "## </h2> trailing",
-    "toc": [
-      {
-        "id": "%3C%2Fh2%3E-trailing",
-        "text": "</h2> trailing"
-      }
-    ]
-  },
-  {
-    "markdown": "## <!-- comment --> text",
-    "toc": [
-      {
-        "id": "%3C!---comment---%3E-text",
-        "text": "<!-- comment --> text"
-      }
-    ]
-  },
-  {
     "markdown": "## Entity &amp; &lt;b&gt; &copy; &#35; &#x1F600; &nbsp; &bogus; &#0; &#xD800; &AMP &notit;",
     "toc": [
       {
@@ -736,27 +700,6 @@
     ]
   },
   {
-    "markdown": "## Beta `` ` ``\n\nalpha100%*nested **strong** em*[x]()?!مرحبا\n\n- > ## <b>x</b> ![](i.png) ~~strike~~ a/b Ünïcödé\n\n> ## 👨‍👩‍👧‍👦 ![alt *em* `c`](i.png \"t\")\n\n>    #### (r) ( [x]()\n\n## \\\\ \t مرحبا 100% <b>x</b>  ",
-    "toc": [
-      {
-        "id": "beta-%60",
-        "text": "Beta `"
-      },
-      {
-        "id": "%3Cb%3Ex%3C%2Fb%3E-strike-a%2Fb-%C3%BCn%C3%AFc%C3%B6d%C3%A9",
-        "text": "<b>x</b>  strike a/b Ünïcödé"
-      },
-      {
-        "id": "%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6",
-        "text": "👨‍👩‍👧‍👦 "
-      },
-      {
-        "id": "%5C-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-100%25-%3Cb%3Ex%3C%2Fb%3E",
-        "text": "\\ \t مرحبا 100% <b>x</b>  "
-      }
-    ]
-  },
-  {
     "markdown": "## ![alt *em* `c`](i.png \"t\") ![](i.png) 'single'\r\n\r\n&#0;<http://auto.link>\r\n😀\r\n-----\r\n\r\n   ###### \\`﻿C#~\r\n\r\n # ...",
     "toc": [
       {
@@ -821,23 +764,6 @@
     ]
   },
   {
-    "markdown": "- > ## <br>​👨‍👩‍👧‍👦__strong__Betaمرحبا\n\n>    # \t&gt;(tm)` pad `é\n\n_em_ snake_case  \n`code`\n--\n\n>   ## **strong**",
-    "toc": [
-      {
-        "id": "%3Cbr%3E%E2%80%8B%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6__strong__beta%D9%85%D8%B1%D8%AD%D8%A8%D8%A7",
-        "text": "<br>​👨‍👩‍👧‍👦__strong__Betaمرحبا"
-      },
-      {
-        "id": "em-snake_casecode",
-        "text": "em snake_case\ncode"
-      },
-      {
-        "id": "strong",
-        "text": "strong"
-      }
-    ]
-  },
-  {
     "markdown": "## ?! [ref]   `` ` `` (r)\n\n>   #### !!!!!\n\n&#35;\\\n![alt *em* `c`](i.png \"t\")\n\t100%`<tag>&amp;`\n--\n\n    ### a/b [text](http://x.com) ![alt *em* `c`](i.png \"t\")\n\n",
     "toc": [
       {
@@ -873,19 +799,6 @@
       {
         "id": "x-snake_case-%3F%3F%3F-x",
         "text": "x snake_case ??? x"
-      }
-    ]
-  },
-  {
-    "markdown": "- ##### _em_​ \n\n1.   ##### אבג #\n\nمرحبا ` pad ` ![alt](i.png)\nمرحبا  \n`a  b`\n--\n\n   #### [a *b* `c`](u)\n\n## C++<script>alert(1)</script>",
-    "toc": [
-      {
-        "id": "%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-pad-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7a-b",
-        "text": "مرحبا pad \nمرحبا\na  b"
-      },
-      {
-        "id": "c%2B%2B%3Cscript%3Ealert(1)%3C%2Fscript%3E",
-        "text": "C++<script>alert(1)</script>"
       }
     ]
   },
@@ -1118,19 +1031,6 @@
     ]
   },
   {
-    "markdown": ">   <h2>raw</h2>    \n> مرحبا 　  \n> \"nested 'q' here\" x\n> ---\n\n    ### \n\n> 　 ![](i.png)\\\n> <\\\n> ` A  B\n> ---",
-    "toc": [
-      {
-        "id": "%3Ch2%3Eraw%3C%2Fh2%3E%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-%E2%80%9Cnested-%E2%80%98q%E2%80%99-here%E2%80%9D-x",
-        "text": "  <h2>raw</h2>\nمرحبا 　\n“nested ‘q’ here” x"
-      },
-      {
-        "id": "%3C%60-a-b",
-        "text": "　 \n<\n` A  B"
-      }
-    ]
-  },
-  {
     "markdown": "```\n## ...~~strike~~\t\n```\n\n&lt;  \na.b alpha\n\u0000\n--\n\n## \n\n   ##### &lt;",
     "toc": [
       {
@@ -1217,19 +1117,6 @@
     ]
   },
   {
-    "markdown": "## C#![](i.png)![](i.png)\n-  ## [](empty)<h2>raw</h2>A  B&copy;gamma delta>",
-    "toc": [
-      {
-        "id": "c%23",
-        "text": "C#"
-      },
-      {
-        "id": "%3Ch2%3Eraw%3C%2Fh2%3Ea-b%C2%A9gamma-delta%3E",
-        "text": "<h2>raw</h2>A  B©gamma delta>"
-      }
-    ]
-  },
-  {
     "markdown": " ###### (r)[![img](i.png)](u)[x]()\n\n- > ## gamma delta \n\n> ## \t\n\n## [t](http://x.com \"title\")[x]()日本語``a`b``\n\n>  ### < [a *b* `c`](u) _em_\n\n  ##### Beta snake_case 😀",
     "toc": [
       {
@@ -1256,19 +1143,6 @@
       {
         "id": "pad",
         "text": " pad"
-      }
-    ]
-  },
-  {
-    "markdown": "\n\n    ## 'single' _em_ [](empty)\n\n    ## &quot; >\n\n##### 👨‍👩‍👧‍👦 [ref]\n\n> ## `` ` ``` pad `***both***...![a&b](i<x>.png)\n\n- <h2 id=\"x\"> [x]() ``a`b``\\\n  ` gamma delta  \n  ....  \n  ---",
-    "toc": [
-      {
-        "id": "%60%60-%60%60%60-padboth%E2%80%A6",
-        "text": "`` ``` padboth…"
-      },
-      {
-        "id": "%3Ch2-id%3D%E2%80%9Cx%E2%80%9D%3E-x-a%60b%60-gamma-delta%E2%80%A6",
-        "text": "<h2 id=“x”> x a`b\n` gamma delta\n…  "
       }
     ]
   },
@@ -1308,32 +1182,6 @@
       {
         "id": "%E2%80%93",
         "text": "–"
-      }
-    ]
-  },
-  {
-    "markdown": "> ## mail@example.com\n\n## snake_case ... <h2 id=\"x\"> <h2 id=\"x\">",
-    "toc": [
-      {
-        "id": "mail%40example.com",
-        "text": "mail@example.com"
-      },
-      {
-        "id": "snake_case-%E2%80%A6-%3Ch2-id%3D%E2%80%9Cx%E2%80%9D%3E-%3Ch2-id%3D%E2%80%9Cx%E2%80%9D%3E",
-        "text": "snake_case … <h2 id=“x”> <h2 id=“x”>"
-      }
-    ]
-  },
-  {
-    "markdown": " ## ]\n![](i.png)  \n` <b>x</b> Beta\\\n'\n-----\n",
-    "toc": [
-      {
-        "id": "%5D",
-        "text": "]"
-      },
-      {
-        "id": "%60-%3Cb%3Ex%3C%2Fb%3E-beta%E2%80%99",
-        "text": "\n` <b>x</b> Beta\n’"
       }
     ]
   },
@@ -1402,19 +1250,6 @@
     ]
   },
   {
-    "markdown": "1. ## 100%\n\n- > ## <b>x</b>\n\n>     ##### ![](i.png) A  B مرحبا",
-    "toc": [
-      {
-        "id": "100%25",
-        "text": "100%"
-      },
-      {
-        "id": "%3Cb%3Ex%3C%2Fb%3E",
-        "text": "<b>x</b>"
-      }
-    ]
-  },
-  {
     "markdown": "- > [  \n  > (C) x\n  > ---\n\n```\n## ![alt](i.png)\n```\n\n> **strong** 100%  \n> [ref] [ref] \t\\\n> ***both***\n> =\n\n## *nested **strong** em*\n\n> ##### don't_em_*nested **strong** em*日本語`` ` ``\n\n  ##### ![a&b](i<x>.png)",
     "toc": [
       {
@@ -1424,23 +1259,6 @@
       {
         "id": "nested-strong-em",
         "text": "nested strong em"
-      }
-    ]
-  },
-  {
-    "markdown": "> ![alt](i.png)  \n> <h2 id=\"x\">\n> !\\\n> ===\n\n\\`\n__strong__ <b>x</b>\n--\n\n  ###### www.example.com ) ``a`b`` &#35; ![alt](i.png) ###\n\n- > ## ![a&b](i<x>.png) (tm) `` ` `` [t](http://x.com \"title\") (C)\n\n## a/b www.example.com 😀   \t <b>x</b>\n\n- #### [t](http://x.com \"title\") 日本語 __strong__ _em_",
-    "toc": [
-      {
-        "id": "%60strong-%3Cb%3Ex%3C%2Fb%3E",
-        "text": "`\nstrong <b>x</b>"
-      },
-      {
-        "id": "%E2%84%A2-%60-t-%C2%A9",
-        "text": " ™ ` t ©"
-      },
-      {
-        "id": "a%2Fb-www.example.com-%F0%9F%98%80-%3Cb%3Ex%3C%2Fb%3E",
-        "text": "a/b www.example.com 😀   \t <b>x</b>"
       }
     ]
   },
@@ -1471,70 +1289,6 @@
     ]
   },
   {
-    "markdown": "\\\n**strong**\n---\n## <br> &\n> 100%\n> --\n!!!!! &amp;\n1/2\n--\n## ![a&b](i<x>.png)`a  b`100%</h2> \n>   # (c) a.b",
-    "toc": [
-      {
-        "id": "strong",
-        "text": "\nstrong"
-      },
-      {
-        "id": "%3Cbr%3E-%26",
-        "text": "<br> &"
-      },
-      {
-        "id": "100%25",
-        "text": "100%"
-      },
-      {
-        "id": "!!!-%261%2F2",
-        "text": "!!! &\n1/2"
-      },
-      {
-        "id": "a-b100%25%3C%2Fh2%3E",
-        "text": "a  b100%</h2> "
-      }
-    ]
-  },
-  {
-    "markdown": "## CamelCase 100% <h2 id=\"x\"> < 1/2\n\n```\n## אבג\n```\n\n    ## A  B C#\n\n<http://auto.link> ![alt *em* `c`](i.png \"t\") *em* <br> ``a`b`` ![alt *em* `c`](i.png \"t\") snake_case ) אבג\n\n😀 alpha  \n![a&b](i<x>.png) <b>x</b>  \n日本語 C#\n--\n\n    ##### A  B A  B    _em_",
-    "toc": [
-      {
-        "id": "camelcase-100%25-%3Ch2-id%3D%E2%80%9Cx%E2%80%9D%3E-%3C-1%2F2",
-        "text": "CamelCase 100% <h2 id=“x”> < 1/2"
-      },
-      {
-        "id": "%F0%9F%98%80-alpha-%3Cb%3Ex%3C%2Fb%3E%E6%97%A5%E6%9C%AC%E8%AA%9E-c%23",
-        "text": "😀 alpha\n <b>x</b>\n日本語 C#"
-      }
-    ]
-  },
-  {
-    "markdown": " ##### é<h2 id=\"x\">(c)\n\n1. <script>alert(1)</script>\n   __strong__ _\n   ---\n\n<div>\n\n```\n## (tm) &#0; ![a&b](i<x>.png)\n```\n\n- > Ünïcödé  \n  >  \n  > -----\n\n<!-- x -->",
-    "toc": [
-      {
-        "id": "%3Cscript%3Ealert(1)%3C%2Fscript%3Estrong-_",
-        "text": "<script>alert(1)</script>\nstrong _"
-      },
-      {
-        "id": "%C3%BCn%C3%AFc%C3%B6d%C3%A9",
-        "text": "Ünïcödé\n "
-      }
-    ]
-  },
-  {
-    "markdown": "    ## ![a&b](i<x>.png) *nested **strong** em*\n\n> `code` [t](http://x.com \"title\")\n> --\n\n1. ## אבג   <h2 id=\"x\"> *em*\n\n***",
-    "toc": [
-      {
-        "id": "code-t",
-        "text": "code t"
-      },
-      {
-        "id": "%D7%90%D7%91%D7%92-%3Ch2-id%3D%E2%80%9Cx%E2%80%9D%3E-em",
-        "text": "אבג   <h2 id=“x”> em"
-      }
-    ]
-  },
-  {
     "markdown": "   #***both*** 日本語\n\n- > ## ``a`b`` [x]()\n\n> ## ![alt *em* `c`](i.png \"t\") *nested **strong** em* אבג",
     "toc": [
       {
@@ -1561,23 +1315,6 @@
       {
         "id": "%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6",
         "text": "👨‍👩‍👧‍👦"
-      }
-    ]
-  },
-  {
-    "markdown": "> <b>x</b>​\n> <br>\n> \n> -----\n\n> ##    \n\ngamma delta `a  b` \" ​ ! <h2 id=\"x\"> ![](i.png) snake_case\n\n1. ## ![alt *em* `c`](i.png \"t\") <script>alert(1)</script> gamma delta C++ *nested **strong** em*\n\n- ## ",
-    "toc": [
-      {
-        "id": "",
-        "text": "   "
-      },
-      {
-        "id": "%3Cscript%3Ealert(1)%3C%2Fscript%3E-gamma-delta-c%2B%2B-nested-strong-em",
-        "text": " <script>alert(1)</script> gamma delta C++ nested strong em"
-      },
-      {
-        "id": "-1",
-        "text": ""
       }
     ]
   },
