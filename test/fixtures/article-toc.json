@@ -1,0 +1,1359 @@
+[
+  {
+    "markdown": "",
+    "toc": []
+  },
+  {
+    "markdown": "\n",
+    "toc": []
+  },
+  {
+    "markdown": "   \n\n  ",
+    "toc": []
+  },
+  {
+    "markdown": "no headings here",
+    "toc": []
+  },
+  {
+    "markdown": "# only h1",
+    "toc": []
+  },
+  {
+    "markdown": "### only h3",
+    "toc": []
+  },
+  {
+    "markdown": "## ",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "##",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "## \n",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "##   spaced   ",
+    "toc": [
+      {
+        "id": "spaced",
+        "text": "spaced"
+      }
+    ]
+  },
+  {
+    "markdown": "## trailing hashes ##",
+    "toc": [
+      {
+        "id": "trailing-hashes",
+        "text": "trailing hashes"
+      }
+    ]
+  },
+  {
+    "markdown": "## trailing hashes ## ",
+    "toc": [
+      {
+        "id": "trailing-hashes",
+        "text": "trailing hashes"
+      }
+    ]
+  },
+  {
+    "markdown": "## Simple",
+    "toc": [
+      {
+        "id": "simple",
+        "text": "Simple"
+      }
+    ]
+  },
+  {
+    "markdown": "## Simple\n\n## Simple",
+    "toc": [
+      {
+        "id": "simple",
+        "text": "Simple"
+      },
+      {
+        "id": "simple-1",
+        "text": "Simple"
+      }
+    ]
+  },
+  {
+    "markdown": "## Simple\n\n## Simple\n\n## Simple",
+    "toc": [
+      {
+        "id": "simple",
+        "text": "Simple"
+      },
+      {
+        "id": "simple-1",
+        "text": "Simple"
+      },
+      {
+        "id": "simple-2",
+        "text": "Simple"
+      }
+    ]
+  },
+  {
+    "markdown": "## A\n## A\n## A-1\n## A",
+    "toc": [
+      {
+        "id": "a",
+        "text": "A"
+      },
+      {
+        "id": "a-1",
+        "text": "A"
+      },
+      {
+        "id": "a-1-1",
+        "text": "A-1"
+      },
+      {
+        "id": "a-2",
+        "text": "A"
+      }
+    ]
+  },
+  {
+    "markdown": "## Title with `code` span",
+    "toc": [
+      {
+        "id": "title-with-code-span",
+        "text": "Title with code span"
+      }
+    ]
+  },
+  {
+    "markdown": "## `<tag>` & \"quotes\" 'single'",
+    "toc": [
+      {
+        "id": "%3Ctag%3E-%26-%E2%80%9Cquotes%E2%80%9D-%E2%80%98single%E2%80%99",
+        "text": "<tag> & “quotes” ‘single’"
+      }
+    ]
+  },
+  {
+    "markdown": "## Entity &amp; &lt;b&gt; &copy; &#35; &#x1F600; &nbsp; &bogus; &#0; &#xD800; &AMP &notit;",
+    "toc": [
+      {
+        "id": "entity-%26-%3Cb%3E-%C2%A9-%23-%F0%9F%98%80-%26bogus%3B-%EF%BF%BD-%EF%BF%BD-%26amp-%26notit%3B",
+        "text": "Entity & <b> © # 😀   &bogus; � � &AMP &notit;"
+      }
+    ]
+  },
+  {
+    "markdown": "## Image ![alt text](pic.png) inside",
+    "toc": [
+      {
+        "id": "image-inside",
+        "text": "Image  inside"
+      }
+    ]
+  },
+  {
+    "markdown": "## ![only image](pic.png)",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "## ![](pic.png)",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "## [![img](i.png)](http://x.com) linked image",
+    "toc": [
+      {
+        "id": "linked-image",
+        "text": " linked image"
+      }
+    ]
+  },
+  {
+    "markdown": "## Alt ![a *em* `c`](i.png \"t\") mix",
+    "toc": [
+      {
+        "id": "alt-mix",
+        "text": "Alt  mix"
+      }
+    ]
+  },
+  {
+    "markdown": "## Link [text](http://x.com \"title\") here",
+    "toc": [
+      {
+        "id": "link-text-here",
+        "text": "Link text here"
+      }
+    ]
+  },
+  {
+    "markdown": "## Auto <http://auto.link> and http://bare.link/path?a=1&b=2 and www.example.com and mail@example.com",
+    "toc": [
+      {
+        "id": "auto-http%3A%2F%2Fauto.link-and-http%3A%2F%2Fbare.link%2Fpath%3Fa%3D1%26b%3D2-and-www.example.com-and-mail%40example.com",
+        "text": "Auto http://auto.link and http://bare.link/path?a=1&b=2 and www.example.com and mail@example.com"
+      }
+    ]
+  },
+  {
+    "markdown": "## [ref] and [ref2]\n\n[ref]: http://r.com",
+    "toc": [
+      {
+        "id": "ref-and-%5Bref2%5D",
+        "text": "ref and [ref2]"
+      }
+    ]
+  },
+  {
+    "markdown": "## *em* **strong** ***both*** ~~strike~~ _u_ __v__",
+    "toc": [
+      {
+        "id": "em-strong-both-strike-u-v",
+        "text": "em strong both strike u v"
+      }
+    ]
+  },
+  {
+    "markdown": "## nested *a **b** c* d",
+    "toc": [
+      {
+        "id": "nested-a-b-c-d",
+        "text": "nested a b c d"
+      }
+    ]
+  },
+  {
+    "markdown": "## Typographer (c) (r) (tm) +- ... -- --- \"double\" 'single' don't \"it's\" 1/2 !!!! ???",
+    "toc": [
+      {
+        "id": "typographer-%C2%A9-%C2%AE-%E2%84%A2-%C2%B1-%E2%80%A6-%E2%80%93-%E2%80%94-%E2%80%9Cdouble%E2%80%9D-%E2%80%98single%E2%80%99-don%E2%80%99t-%E2%80%9Cit%E2%80%99s%E2%80%9D-1%2F2-!!!-%3F%3F%3F",
+        "text": "Typographer © ® ™ ± … – — “double” ‘single’ don’t “it’s” 1/2 !!! ???"
+      }
+    ]
+  },
+  {
+    "markdown": "## Unicode é ü 日本語 😀 👨‍👩‍👧‍👦 é אבג مرحبا",
+    "toc": [
+      {
+        "id": "unicode-%C3%A9-%C3%BC-%E6%97%A5%E6%9C%AC%E8%AA%9E-%F0%9F%98%80-%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6-e%CC%81-%D7%90%D7%91%D7%92-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7",
+        "text": "Unicode é ü 日本語 😀 👨‍👩‍👧‍👦 é אבג مرحبا"
+      }
+    ]
+  },
+  {
+    "markdown": "## NBSP and LS​ZWSP﻿BOM　ideographic",
+    "toc": [
+      {
+        "id": "nbsp-and-ls%E2%80%8Bzwsp-bom-ideographic",
+        "text": "NBSP and LS​ZWSP﻿BOM　ideographic"
+      }
+    ]
+  },
+  {
+    "markdown": "## ctrl \u0001 \u000b \f   end",
+    "toc": [
+      {
+        "id": "ctrl-%01-%7F-%C2%85-end",
+        "text": "ctrl \u0001 \u000b \f   end"
+      }
+    ]
+  },
+  {
+    "markdown": "## nul \u0000 byte",
+    "toc": [
+      {
+        "id": "nul-%EF%BF%BD-byte",
+        "text": "nul � byte"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext two\n---",
+    "toc": [
+      {
+        "id": "setext-two",
+        "text": "Setext two"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext line one\nline two\n---",
+    "toc": [
+      {
+        "id": "setext-line-oneline-two",
+        "text": "Setext line one\nline two"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext hard  \nbreak\n---",
+    "toc": [
+      {
+        "id": "setext-hardbreak",
+        "text": "Setext hard\nbreak"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext backslash\\\nbreak\n---",
+    "toc": [
+      {
+        "id": "setext-backslashbreak",
+        "text": "Setext backslash\nbreak"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext *em*\nacross `code`\nlines\n-----",
+    "toc": [
+      {
+        "id": "setext-emacross-codelines",
+        "text": "Setext em\nacross code\nlines"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext one\n===",
+    "toc": []
+  },
+  {
+    "markdown": "Setext image ![a](b.png)\nnext\n---",
+    "toc": [
+      {
+        "id": "setext-image-next",
+        "text": "Setext image \nnext"
+      }
+    ]
+  },
+  {
+    "markdown": "Setext trailing space  \n---",
+    "toc": [
+      {
+        "id": "setext-trailing-space",
+        "text": "Setext trailing space"
+      }
+    ]
+  },
+  {
+    "markdown": "  Setext indented\n  ---",
+    "toc": [
+      {
+        "id": "setext-indented",
+        "text": "Setext indented"
+      }
+    ]
+  },
+  {
+    "markdown": "> ## In blockquote",
+    "toc": [
+      {
+        "id": "in-blockquote",
+        "text": "In blockquote"
+      }
+    ]
+  },
+  {
+    "markdown": "> > ## Nested blockquote",
+    "toc": [
+      {
+        "id": "nested-blockquote",
+        "text": "Nested blockquote"
+      }
+    ]
+  },
+  {
+    "markdown": "- ## In list item",
+    "toc": [
+      {
+        "id": "in-list-item",
+        "text": "In list item"
+      }
+    ]
+  },
+  {
+    "markdown": "- item\n\n  ## Heading in item",
+    "toc": [
+      {
+        "id": "heading-in-item",
+        "text": "Heading in item"
+      }
+    ]
+  },
+  {
+    "markdown": "1. ## Ordered list",
+    "toc": [
+      {
+        "id": "ordered-list",
+        "text": "Ordered list"
+      }
+    ]
+  },
+  {
+    "markdown": "- - ## Nested lists",
+    "toc": [
+      {
+        "id": "nested-lists",
+        "text": "Nested lists"
+      }
+    ]
+  },
+  {
+    "markdown": "> - ## Quote then list",
+    "toc": [
+      {
+        "id": "quote-then-list",
+        "text": "Quote then list"
+      }
+    ]
+  },
+  {
+    "markdown": "* ## star list\n* ## second",
+    "toc": [
+      {
+        "id": "star-list",
+        "text": "star list"
+      },
+      {
+        "id": "second",
+        "text": "second"
+      }
+    ]
+  },
+  {
+    "markdown": "    ## indented code\n\nreal text",
+    "toc": []
+  },
+  {
+    "markdown": "```\n## in fence\n```",
+    "toc": []
+  },
+  {
+    "markdown": "~~~md\n## in tilde fence\n~~~",
+    "toc": []
+  },
+  {
+    "markdown": "`## in inline code`",
+    "toc": []
+  },
+  {
+    "markdown": "\\## escaped hash",
+    "toc": []
+  },
+  {
+    "markdown": "## \\*escaped\\* \\_text\\_",
+    "toc": [
+      {
+        "id": "*escaped*-_text_",
+        "text": "*escaped* _text_"
+      }
+    ]
+  },
+  {
+    "markdown": "| h |\n|---|\n| ## cell |",
+    "toc": []
+  },
+  {
+    "markdown": "---\n## after hr\n---",
+    "toc": [
+      {
+        "id": "after-hr",
+        "text": "after hr"
+      }
+    ]
+  },
+  {
+    "markdown": "## before table\n\n| a | b |\n|---|---|\n| 1 | 2 |",
+    "toc": [
+      {
+        "id": "before-table",
+        "text": "before table"
+      }
+    ]
+  },
+  {
+    "markdown": "# One\n## Two\n### Three\n## Four\n#### Five\n## Six\n",
+    "toc": [
+      {
+        "id": "two",
+        "text": "Two"
+      },
+      {
+        "id": "four",
+        "text": "Four"
+      },
+      {
+        "id": "six",
+        "text": "Six"
+      }
+    ]
+  },
+  {
+    "markdown": "text\n## immediately after text",
+    "toc": [
+      {
+        "id": "immediately-after-text",
+        "text": "immediately after text"
+      }
+    ]
+  },
+  {
+    "markdown": "## heading\ntext right after",
+    "toc": [
+      {
+        "id": "heading",
+        "text": "heading"
+      }
+    ]
+  },
+  {
+    "markdown": "## a\r\n\r\ntext\r\n## b\r\n",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      },
+      {
+        "id": "b",
+        "text": "b"
+      }
+    ]
+  },
+  {
+    "markdown": "## a\r## b\r",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      },
+      {
+        "id": "b",
+        "text": "b"
+      }
+    ]
+  },
+  {
+    "markdown": "## tab\tseparated\t",
+    "toc": [
+      {
+        "id": "tab-separated",
+        "text": "tab\tseparated"
+      }
+    ]
+  },
+  {
+    "markdown": "##\ttab after hashes",
+    "toc": [
+      {
+        "id": "tab-after-hashes",
+        "text": "tab after hashes"
+      }
+    ]
+  },
+  {
+    "markdown": "> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > ## deep quote",
+    "toc": []
+  },
+  {
+    "markdown": "- - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - - ## deep list",
+    "toc": []
+  },
+  {
+    "markdown": "> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > ## nesting near the limit",
+    "toc": [
+      {
+        "id": "nesting-near-the-limit",
+        "text": "nesting near the limit"
+      }
+    ]
+  },
+  {
+    "markdown": "> > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > > ## nesting past the limit",
+    "toc": []
+  },
+  {
+    "markdown": "## surrogate pair 😀 ok",
+    "toc": [
+      {
+        "id": "surrogate-pair-%F0%9F%98%80-ok",
+        "text": "surrogate pair 😀 ok"
+      }
+    ]
+  },
+  {
+    "markdown": "## lone high \ud800 surrogate",
+    "parsingError": "URI malformed",
+    "toc": []
+  },
+  {
+    "markdown": "## lone low \udfff surrogate",
+    "parsingError": "URI malformed",
+    "toc": []
+  },
+  {
+    "markdown": "## ünï ## ünï",
+    "toc": [
+      {
+        "id": "%C3%BCn%C3%AF-%23%23-%C3%BCn%C3%AF",
+        "text": "ünï ## ünï"
+      }
+    ]
+  },
+  {
+    "markdown": "## Ünï\n## ünï",
+    "toc": [
+      {
+        "id": "%C3%BCn%C3%AF",
+        "text": "Ünï"
+      },
+      {
+        "id": "%C3%BCn%C3%AF-1",
+        "text": "ünï"
+      }
+    ]
+  },
+  {
+    "markdown": "## a b\n## a  b\n## a-b",
+    "toc": [
+      {
+        "id": "a-b",
+        "text": "a b"
+      },
+      {
+        "id": "a-b-1",
+        "text": "a  b"
+      },
+      {
+        "id": "a-b-2",
+        "text": "a-b"
+      }
+    ]
+  },
+  {
+    "markdown": "## 100%\n## 100%25",
+    "toc": [
+      {
+        "id": "100%25",
+        "text": "100%"
+      },
+      {
+        "id": "100%2525",
+        "text": "100%25"
+      }
+    ]
+  },
+  {
+    "markdown": "## C++\n## C#",
+    "toc": [
+      {
+        "id": "c%2B%2B",
+        "text": "C++"
+      },
+      {
+        "id": "c%23",
+        "text": "C#"
+      }
+    ]
+  },
+  {
+    "markdown": "## ?!\n## ?!",
+    "toc": [
+      {
+        "id": "%3F!",
+        "text": "?!"
+      },
+      {
+        "id": "%3F!-1",
+        "text": "?!"
+      }
+    ]
+  },
+  {
+    "markdown": "## ![alt *em* `c`](i.png \"t\") ![](i.png) 'single'\r\n\r\n&#0;<http://auto.link>\r\n😀\r\n-----\r\n\r\n   ###### \\`﻿C#~\r\n\r\n # ...",
+    "toc": [
+      {
+        "id": "%E2%80%98single%E2%80%99",
+        "text": "  ‘single’"
+      },
+      {
+        "id": "%EF%BF%BDhttp%3A%2F%2Fauto.link%F0%9F%98%80",
+        "text": "�http://auto.link\n😀"
+      }
+    ]
+  },
+  {
+    "markdown": "  100%``a`b``*nested **strong** em*gamma delta\n\n> ## `<tag>&amp;` C++ 100% `code`\n\n> ## 😀 [ref] 😀 +- _em_\n\n- ## [ Ünïcödé",
+    "toc": [
+      {
+        "id": "%3Ctag%3E%26amp%3B-c%2B%2B-100%25-code",
+        "text": "<tag>&amp; C++ 100% code"
+      },
+      {
+        "id": "%F0%9F%98%80-%5Bref%5D-%F0%9F%98%80-%C2%B1-em",
+        "text": "😀 [ref] 😀 ± em"
+      },
+      {
+        "id": "%5B-%C3%BCn%C3%AFc%C3%B6d%C3%A9",
+        "text": "[ Ünïcödé"
+      }
+    ]
+  },
+  {
+    "markdown": "    ## \t < +-\n\nalpha\\*100%\n--\n\n   ### CamelCase 👨‍👩‍👧‍👦 `a  b` #\n\n> ## **strong** אבג ",
+    "toc": [
+      {
+        "id": "alpha*100%25",
+        "text": "alpha*100%"
+      },
+      {
+        "id": "strong-%D7%90%D7%91%D7%92-%C2%85",
+        "text": "strong אבג "
+      }
+    ]
+  },
+  {
+    "markdown": "- *em*  \n  [a *b* `c`](u)\n  --\n ## &nbsp; **strong** &nbsp;   [text](http://x.com) [a *b* `c`](u)\n***\n   ## \"quoted\"`code`&bogus;C++(tm) ###\n## ",
+    "toc": [
+      {
+        "id": "ema-b-c",
+        "text": "em\na b c"
+      },
+      {
+        "id": "strong-text-a-b-c",
+        "text": "  strong     text a b c"
+      },
+      {
+        "id": "%22quoted%22code%26bogus%3Bc%2B%2B%E2%84%A2",
+        "text": "\"quoted\"code&bogus;C++™"
+      },
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "## ?! [ref]   `` ` `` (r)\n\n>   #### !!!!!\n\n&#35;\\\n![alt *em* `c`](i.png \"t\")\n\t100%`<tag>&amp;`\n--\n\n    ### a/b [text](http://x.com) ![alt *em* `c`](i.png \"t\")\n\n",
+    "toc": [
+      {
+        "id": "%3F!-%5Bref%5D-%60-%C2%AE",
+        "text": "?! [ref]   ` ®"
+      },
+      {
+        "id": "%23100%25%3Ctag%3E%26amp%3B",
+        "text": "#\n\n100%<tag>&amp;"
+      }
+    ]
+  },
+  {
+    "markdown": "## *nested **strong** em* Ünïcödé *nested **strong** em* [![img](i.png)](u)\n    #### **strong**(c)é\t100%`code`\n[](empty) ![alt *em* `c`](i.png \"t\")\n## |",
+    "toc": [
+      {
+        "id": "nested-strong-em-%C3%BCn%C3%AFc%C3%B6d%C3%A9-nested-strong-em",
+        "text": "nested strong em Ünïcödé nested strong em "
+      },
+      {
+        "id": "%7C",
+        "text": "|"
+      }
+    ]
+  },
+  {
+    "markdown": "\\_\n--\n\n>     ###### [x]()\n\n## x snake_case ??? x\n\n",
+    "toc": [
+      {
+        "id": "_",
+        "text": "_"
+      },
+      {
+        "id": "x-snake_case-%3F%3F%3F-x",
+        "text": "x snake_case ??? x"
+      }
+    ]
+  },
+  {
+    "markdown": "> ## &#35;1/2*nested **strong** em*http://bare.link/path?a=1&b=2C#\r\r## Beta😀  100%",
+    "toc": [
+      {
+        "id": "%231%2F2nested-strong-emhttp%3A%2F%2Fbare.link%2Fpath%3Fa%3D1%26b%3D2c%23",
+        "text": "#1/2nested strong emhttp://bare.link/path?a=1&b=2C#"
+      },
+      {
+        "id": "beta%F0%9F%98%80-100%25",
+        "text": "Beta😀  100%"
+      }
+    ]
+  },
+  {
+    "markdown": " ##### !CamelCase　\n\n- snake_case\\#  \n  x  \n  Beta\u0001\n  ---\n\n> ## (c)_em_!\n\n<\n=\n\n## [t](http://x.com \"title\") 100% (r)\n\n| a | b |\n|---|---|\n| \t | [a *b* `c`](u) ~~strike~~ A  B |",
+    "toc": [
+      {
+        "id": "snake_case%23xbeta%01",
+        "text": "snake_case#\nx\nBeta\u0001"
+      },
+      {
+        "id": "%C2%A9em!",
+        "text": "©em!"
+      },
+      {
+        "id": "t-100%25-%C2%AE",
+        "text": "t 100% ®"
+      }
+    ]
+  },
+  {
+    "markdown": "- > ## ``a`b``   *nested **strong** em* 日本語  \r\n\r\n   ### snake_case C# &#35; >\r\n\r\n--![a&b](i<x>.png)\r\n-----",
+    "toc": [
+      {
+        "id": "a%60b-nested-strong-em-%E6%97%A5%E6%9C%AC%E8%AA%9E",
+        "text": "a`b   nested strong em 日本語  "
+      },
+      {
+        "id": "%E2%80%93",
+        "text": "–"
+      }
+    ]
+  },
+  {
+    "markdown": "[![img](i.png)](u) ![alt *em* `c`](i.png \"t\") a/b > 日本語 😀\r\n\r\n    ##👨‍👩‍👧‍👦 `<tag>&amp;` ~ < C++ `<tag>&amp;`\r\n\r\n######   مرحبا~~strike~~ #\r\n\r\n> ##  \r\n\r\n[a *b* `c`](u)\r\n\"nested 'q' here\" ﻿\r\n![a&b](i<x>.png)\r\n-----",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      },
+      {
+        "id": "a-b-c%E2%80%9Cnested-%E2%80%98q%E2%80%99-here%E2%80%9D",
+        "text": "a b c\n“nested ‘q’ here” ﻿\n"
+      }
+    ]
+  },
+  {
+    "markdown": "## a/b 100% [x]() ![alt *em* `c`](i.png \"t\") http://bare.link/path?a=1&b=2\n\n #### ***both***é*<b>x</b>!\n\n- `a  b`\n  &#x1F600;\n  ===\n\n## _em_ [t](http://x.com \"title\") -- [ref] http://bare.link/path?a=1&b=2",
+    "toc": [
+      {
+        "id": "a%2Fb-100%25-x-http%3A%2F%2Fbare.link%2Fpath%3Fa%3D1%26b%3D2",
+        "text": "a/b 100% x  http://bare.link/path?a=1&b=2"
+      },
+      {
+        "id": "em-t-%E2%80%93-%5Bref%5D-http%3A%2F%2Fbare.link%2Fpath%3Fa%3D1%26b%3D2",
+        "text": "em t – [ref] http://bare.link/path?a=1&b=2"
+      }
+    ]
+  },
+  {
+    "markdown": "&AMP [ref] `a  b` & `<tag>&amp;` snake_case\n\n ## ~~strike~~ ![alt *em* `c`](i.png \"t\") (r)\n\n[\nalpha\n-----\n\n![a&b](i<x>.png) 👨‍👩‍👧‍👦 & ![alt](i.png) (tm) (c) \\# ![a&b](i<x>.png)\n\n>    #### C++ ![alt *em* `c`](i.png \"t\")\n\n- >  ##### é --- www.example.com <script>alert(1)</script>",
+    "toc": [
+      {
+        "id": "strike-%C2%AE",
+        "text": "strike  ®"
+      },
+      {
+        "id": "%5Balpha",
+        "text": "[\nalpha"
+      }
+    ]
+  },
+  {
+    "markdown": "> ## \n  ##### \n## )\n-    ##### ![](i.png) <br> 　 مرحبا",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      },
+      {
+        "id": ")",
+        "text": ")"
+      }
+    ]
+  },
+  {
+    "markdown": "## 😀\n\n- > a/b\n  > ===\n\n﻿ __strong__ 100% \" ``a`b`` 　\n\n**strong**?!`<tag>&amp;` 日本語\n\n## ` pad `![a&b](i<x>.png)_em_!!!!!\f**strong**\n\n- ###### \\![](i.png)",
+    "toc": [
+      {
+        "id": "%F0%9F%98%80",
+        "text": "😀"
+      },
+      {
+        "id": "padem!!!-strong",
+        "text": "padem!!!\fstrong"
+      }
+    ]
+  },
+  {
+    "markdown": "## ` 😀 C#\n  ``a`b``   \" \\\n## gamma delta",
+    "toc": [
+      {
+        "id": "%60-%F0%9F%98%80-c%23",
+        "text": "` 😀 C#"
+      },
+      {
+        "id": "gamma-delta",
+        "text": "gamma delta"
+      }
+    ]
+  },
+  {
+    "markdown": "1. ....   ![alt *em* `c`](i.png \"t\")\r   -----\r\r    ## &AMPCamelCase...\r\r?! < alpha\r---",
+    "toc": [
+      {
+        "id": "%E2%80%A6",
+        "text": "…   "
+      },
+      {
+        "id": "%26ampcamelcase%E2%80%A6",
+        "text": "&AMPCamelCase…"
+      },
+      {
+        "id": "%3F!-%3C-alpha",
+        "text": "?! < alpha"
+      }
+    ]
+  },
+  {
+    "markdown": "## `<tag>&amp;` a/b A  B <http://auto.link> ....\n\n## Beta日本語|[ref]__strong__Ünïcödé",
+    "toc": [
+      {
+        "id": "%3Ctag%3E%26amp%3B-a%2Fb-a-b-http%3A%2F%2Fauto.link-%E2%80%A6",
+        "text": "<tag>&amp; a/b A  B http://auto.link …"
+      },
+      {
+        "id": "beta%E6%97%A5%E6%9C%AC%E8%AA%9E%7C%5Bref%5D__strong__%C3%BCn%C3%AFc%C3%B6d%C3%A9",
+        "text": "Beta日本語|[ref]__strong__Ünïcödé"
+      }
+    ]
+  },
+  {
+    "markdown": " \n\n## ``a`b``   é\n\n\n\n##   `` ` `` ###\n\n## | [t](http://x.com \"title\") ]",
+    "toc": [
+      {
+        "id": "a%60b-e%CC%81",
+        "text": "a`b   é"
+      },
+      {
+        "id": "%60",
+        "text": "  `"
+      },
+      {
+        "id": "%7C-t-%5D",
+        "text": "| t ]"
+      }
+    ]
+  },
+  {
+    "markdown": "## ``a`b``\n\n```\n## \f\n```\n\n## !\n\n> ##### CamelCase 'single' [ref] ###",
+    "toc": [
+      {
+        "id": "a%60b",
+        "text": "a`b"
+      },
+      {
+        "id": "!",
+        "text": "!"
+      }
+    ]
+  },
+  {
+    "markdown": "- > C# `code`\n  > --\n\n## `a  b`\n\n### ``a`b`` 😀 <http://auto.link> ![](i.png) é CamelCase\n\n> !!!!! Beta 　\n> -----\n\n    ## \\ _em_",
+    "toc": [
+      {
+        "id": "c%23-code",
+        "text": "C# code"
+      },
+      {
+        "id": "a-b",
+        "text": "a  b"
+      },
+      {
+        "id": "!!!-beta",
+        "text": "!!! Beta 　"
+      }
+    ]
+  },
+  {
+    "markdown": "1. ## -- _em_\r\n\r\n   #### [text](http://x.com)\r\n\r\n    #### [ &AMP a/b ﻿\r\n\r\n![alt *em* `c`](i.png \"t\") ``a`b``\\\r\n(c) &quot; ![alt](i.png)\r\n---\r\n\r\nsnake_case ~~strike~~\r\n===\r\n\r\n## `",
+    "toc": [
+      {
+        "id": "%E2%80%93-_em_",
+        "text": "– _em_"
+      },
+      {
+        "id": "a%60b%C2%A9-%22",
+        "text": " a`b\n© \" "
+      },
+      {
+        "id": "%60",
+        "text": "`"
+      }
+    ]
+  },
+  {
+    "markdown": ">  # `code`---\n1. ## ![alt](i.png) > Beta ]\n-    # ![a&b](i<x>.png)   ' a.b &quot; \n   !!!!! *em* ' `<tag>&amp;` **strong** ` pad `\n## C++",
+    "toc": [
+      {
+        "id": "%3E-beta-%5D",
+        "text": " > Beta ]"
+      },
+      {
+        "id": "c%2B%2B",
+        "text": "C++"
+      }
+    ]
+  },
+  {
+    "markdown": "```\n## ...~~strike~~\t\n```\n\n&lt;  \na.b alpha\n\u0000\n--\n\n## \n\n   ##### &lt;",
+    "toc": [
+      {
+        "id": "%3Ca.b-alpha%EF%BF%BD",
+        "text": "<\na.b alpha\n�"
+      },
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "  ###### \"quoted\"😀<`` ` ````a`b`` #\n\n> ##  ![](i.png)`code`*\n\n    ## \f**strong**![alt](i.png)\n\n## gamma delta\n\nalphamail@example.com...\n--\n\n### <!-- c -->日本語???*nested **strong** em*&bogus;http://bare.link/path?a=1&b=2",
+    "toc": [
+      {
+        "id": "code*",
+        "text": " code*"
+      },
+      {
+        "id": "gamma-delta",
+        "text": "gamma delta"
+      },
+      {
+        "id": "alphamail%40example.com%E2%80%A6",
+        "text": "alphamail@example.com…"
+      }
+    ]
+  },
+  {
+    "markdown": "## *nested **strong** em*\n\n## 😀 \u0001\n\n1.     ## *`code`\"nested 'q' here\"]![a&b](i<x>.png)\n\n` ﻿\n\n## alpha 日本語 C#",
+    "toc": [
+      {
+        "id": "nested-strong-em",
+        "text": "nested strong em"
+      },
+      {
+        "id": "%F0%9F%98%80-%01",
+        "text": "😀 \u0001"
+      },
+      {
+        "id": "alpha-%E6%97%A5%E6%9C%AC%E8%AA%9E-c%23",
+        "text": "alpha 日本語 C#"
+      }
+    ]
+  },
+  {
+    "markdown": "    ## \n***both*** ***both*** snake_case\n    ###### \n## ` pad ` \t\n> a.b don't mail@example.com\n> -----",
+    "toc": [
+      {
+        "id": "pad",
+        "text": "pad"
+      },
+      {
+        "id": "a.b-don%E2%80%99t-mail%40example.com",
+        "text": "a.b don’t mail@example.com"
+      }
+    ]
+  },
+  {
+    "markdown": ">     ### www.example.com\n\n1.   #### ![alt](i.png) ﻿    ~\n\n>  #### _ #\n\n ## ``a`b``***both***`<tag>&amp;`![alt](i.png) #\n\n***\n\n<  \n---",
+    "toc": [
+      {
+        "id": "a%60bboth%3Ctag%3E%26amp%3B",
+        "text": "a`bboth<tag>&amp;"
+      },
+      {
+        "id": "%3C",
+        "text": "<"
+      }
+    ]
+  },
+  {
+    "markdown": "    ### &AMP\n\n- ## CamelCase\n\n```\n## A  B    ~~strike~~\n```\n\n## \"quoted\" \f \\\\ ~ A  B\n\n    ## &bogus;C#...\n\n| a | b |\n|---|---|\n| www.example.com | `a  b` [ `` ` `` |",
+    "toc": [
+      {
+        "id": "camelcase",
+        "text": "CamelCase"
+      },
+      {
+        "id": "%E2%80%9Cquoted%E2%80%9D-%5C-~-a-b",
+        "text": "“quoted” \f \\ ~ A  B"
+      }
+    ]
+  },
+  {
+    "markdown": " ###### (r)[![img](i.png)](u)[x]()\n\n- > ## gamma delta \n\n> ## \t\n\n## [t](http://x.com \"title\")[x]()日本語``a`b``\n\n>  ### < [a *b* `c`](u) _em_\n\n  ##### Beta snake_case 😀",
+    "toc": [
+      {
+        "id": "gamma-delta",
+        "text": "gamma delta"
+      },
+      {
+        "id": "",
+        "text": ""
+      },
+      {
+        "id": "tx%E6%97%A5%E6%9C%AC%E8%AA%9Ea%60b",
+        "text": "tx日本語a`b"
+      }
+    ]
+  },
+  {
+    "markdown": "- <http://auto.link>&copy;\n  ===\n\n## __strong__ *nested **strong** em*\n\n## ![alt](i.png) ` pad `",
+    "toc": [
+      {
+        "id": "strong-nested-strong-em",
+        "text": "strong nested strong em"
+      },
+      {
+        "id": "pad",
+        "text": " pad"
+      }
+    ]
+  },
+  {
+    "markdown": "> ## ![alt](i.png)\\\\[ref]\n\n  ###*nested **strong** em* ###\n\n>  ## [ref]   é [t](http://x.com \"title\")",
+    "toc": [
+      {
+        "id": "%5C%5Bref%5D",
+        "text": "\\[ref]"
+      },
+      {
+        "id": "%5Bref%5D-e%CC%81-t",
+        "text": "[ref]   é t"
+      }
+    ]
+  },
+  {
+    "markdown": "1. ## ! .... <http://auto.link> ---  \n\n    ## mail@example.com__strong__",
+    "toc": [
+      {
+        "id": "!-%E2%80%A6-http%3A%2F%2Fauto.link-%E2%80%94",
+        "text": "! … http://auto.link —  "
+      },
+      {
+        "id": "mail%40example.com__strong__",
+        "text": "mail@example.com__strong__"
+      }
+    ]
+  },
+  {
+    "markdown": "-    #### alpha **strong** 日本語 a.b אבג\n\n##   CamelCase &#x1F600; ![alt](i.png) ~~strike~~\n\n   ##### | ***both*** **strong**   [t](http://x.com \"title\") `<tag>&amp;` ###\n\n>    ## -- ##\n\n<div>",
+    "toc": [
+      {
+        "id": "camelcase-%F0%9F%98%80-strike",
+        "text": "  CamelCase 😀  strike"
+      },
+      {
+        "id": "%E2%80%93",
+        "text": "–"
+      }
+    ]
+  },
+  {
+    "markdown": "## 　 😀 CamelCase ![a&b](i<x>.png) x A  B\n> ## é ![alt *em* `c`](i.png \"t\") 'single' C#\n| a | b |\n|---|---|\n| (tm) | ( [ref] __strong__ |\n   # `<tag>&amp;` (tm) ' (r)\n- > #### (C) ***both*** ###\n> ## ![a&b](i<x>.png)",
+    "toc": [
+      {
+        "id": "%F0%9F%98%80-camelcase-x-a-b",
+        "text": "　 😀 CamelCase  x A  B"
+      },
+      {
+        "id": "e%CC%81-%E2%80%98single%E2%80%99-c%23",
+        "text": "é  ‘single’ C#"
+      },
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "> ## ![a&b](i<x>.png)\n\na/b ...\né \t\nBeta [ref]\n--\n\n# <http://auto.link>\n\n> ***both***\n> ---",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      },
+      {
+        "id": "a%2Fb-%E2%80%A6e%CC%81-beta-%5Bref%5D",
+        "text": "a/b …\né \t\nBeta [ref]"
+      },
+      {
+        "id": "both",
+        "text": "both"
+      }
+    ]
+  },
+  {
+    "markdown": "- > ## ``a`b`` C++\n> gamma delta snake_case gamma delta\n> -----\n  #### [](empty) --- &#35; &bogus; A  B",
+    "toc": [
+      {
+        "id": "a%60b-c%2B%2B",
+        "text": "a`b C++"
+      },
+      {
+        "id": "gamma-delta-snake_case-gamma-delta",
+        "text": "gamma delta snake_case gamma delta"
+      }
+    ]
+  },
+  {
+    "markdown": "a.b \" >\n1. ## &copy; ![alt](i.png) ​ (tm)\n    ##   [](empty) \\#\ndon'talpha﻿  \n` pad `C#  \n--\n===\n   ###### &nbsp;　A  B`` ` ````a`b``",
+    "toc": [
+      {
+        "id": "%C2%A9-%E2%80%8B-%E2%84%A2",
+        "text": "©  ​ ™"
+      },
+      {
+        "id": "%23",
+        "text": " #"
+      },
+      {
+        "id": "don%E2%80%99talpha-padc%23",
+        "text": "don’talpha﻿\npadC#"
+      }
+    ]
+  },
+  {
+    "markdown": "- > [  \n  > (C) x\n  > ---\n\n```\n## ![alt](i.png)\n```\n\n> **strong** 100%  \n> [ref] [ref] \t\\\n> ***both***\n> =\n\n## *nested **strong** em*\n\n> ##### don't_em_*nested **strong** em*日本語`` ` ``\n\n  ##### ![a&b](i<x>.png)",
+    "toc": [
+      {
+        "id": "%5B%C2%A9-x",
+        "text": "[\n© x"
+      },
+      {
+        "id": "nested-strong-em",
+        "text": "nested strong em"
+      }
+    ]
+  },
+  {
+    "markdown": "- !!!!! Beta &AMP  \n  ![](i.png) CamelCase  \n  --\n\n## )\n\n    ## >   *nested **strong** em*\n\n    ## ``a`b``\n\n  ### >\n\n    ### ]CamelCase\\\\__strong__",
+    "toc": [
+      {
+        "id": "!!!-beta-%26amp-camelcase",
+        "text": "!!! Beta &AMP\n CamelCase  "
+      },
+      {
+        "id": ")",
+        "text": ")"
+      }
+    ]
+  },
+  {
+    "markdown": "| a | b |\n|---|---|\n| C++ [t](http://x.com \"title\") | a.b x |\n\nאבג  \n[text](http://x.com)\n===\n\n## (tm)***both***`` ` ``![alt *em* `c`](i.png \"t\")\n\n> ## 😀 ?! snake_case",
+    "toc": [
+      {
+        "id": "%E2%84%A2both%60",
+        "text": "™both`"
+      },
+      {
+        "id": "%F0%9F%98%80-%3F!-snake_case",
+        "text": "😀 ?! snake_case"
+      }
+    ]
+  },
+  {
+    "markdown": "   #***both*** 日本語\n\n- > ## ``a`b`` [x]()\n\n> ## ![alt *em* `c`](i.png \"t\") *nested **strong** em* אבג",
+    "toc": [
+      {
+        "id": "a%60b-x",
+        "text": "a`b x"
+      },
+      {
+        "id": "nested-strong-em-%D7%90%D7%91%D7%92",
+        "text": " nested strong em אבג"
+      }
+    ]
+  },
+  {
+    "markdown": "## snake_case snake_case x\n\n- > ## `a  b` ![](i.png) [](empty)  \n\n| a | b |\n|---|---|\n| \\_ [t](http://x.com \"title\") مرحبا | &lt; |\n\n## 👨‍👩‍👧‍👦\n\n### *nested **strong** em* \t ' A  B\n\n![](i.png)__strong__![](i.png)a/b![a&b](i<x>.png)(tm)",
+    "toc": [
+      {
+        "id": "snake_case-snake_case-x",
+        "text": "snake_case snake_case x"
+      },
+      {
+        "id": "a-b",
+        "text": "a  b    "
+      },
+      {
+        "id": "%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6",
+        "text": "👨‍👩‍👧‍👦"
+      }
+    ]
+  },
+  {
+    "markdown": "-  [x]()&#x1F600;\n  \n  ---\nalpha (tm)\n-----\n ###### !!!!! \"   ``a`b`` \\ \\`\n- > ## __strong__ Beta Beta\n    ## ` pad ` `\n1. ``a`b`` a/b\n   -----",
+    "toc": [
+      {
+        "id": "alpha-%E2%84%A2",
+        "text": "alpha ™"
+      },
+      {
+        "id": "strong-beta-beta",
+        "text": "strong Beta Beta"
+      },
+      {
+        "id": "pad-%60",
+        "text": "pad `"
+      },
+      {
+        "id": "a%60b-a%2Fb",
+        "text": "a`b a/b"
+      }
+    ]
+  },
+  {
+    "markdown": "&nbsp; ![a&b](i<x>.png)\n\n....\n-----\n\n'single'\n---\n\n ##### Beta x ##\n\n## &amp; ``a`b`` +- ``a`b`` \" 😀\n\n```\n## `a  b`\n```",
+    "toc": [
+      {
+        "id": "%E2%80%A6",
+        "text": "…"
+      },
+      {
+        "id": "%E2%80%98single%E2%80%99",
+        "text": "‘single’"
+      },
+      {
+        "id": "%26-a%60b-%C2%B1-a%60b-%22-%F0%9F%98%80",
+        "text": "& a`b ± a`b \" 😀"
+      }
+    ]
+  }
+]
