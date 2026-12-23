@@ -61,7 +61,6 @@
     "@heroku-cli/command": "^13.2.2",
     "@heroku/heroku-cli-util": "^10.8.0",
     "@oclif/core": "^4.0.0",
-    "cheerio": "^1.2.0",
     "chokidar": "^5.0.0",
     "debug": "^4.4.3",
     "express": "^5.2.1",
@@ -95,7 +94,6 @@
   "overrides": {
     "@oclif/core": {
       "minimatch": "^11.0.10"
-    },
-    "parse5": "^8.1.1"
+    }
   }
 }
