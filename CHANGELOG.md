@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.0.11](https://github.com/heroku/devcenter-cli/compare/plugin-devcenter-v2.0.10...plugin-devcenter-v2.0.11) (2026-12-23)
+
+
+### Dependencies
+
+* bump semver ([#163](https://github.com/heroku/devcenter-cli/issues/163)) ([785a862](https://github.com/heroku/devcenter-cli/commit/785a862048f58c6622f199314b553d7f23bba528))
+* override parse5 to the patched 8.x line ([#166](https://github.com/heroku/devcenter-cli/issues/166)) ([85dc8e9](https://github.com/heroku/devcenter-cli/commit/85dc8e9c2b361da76b14afcd20834aefe339ed41))
+
 ## [2.0.10](https://github.com/heroku/devcenter-cli/compare/plugin-devcenter-v2.0.9...plugin-devcenter-v2.0.10) (2026-12-10)
 
 
