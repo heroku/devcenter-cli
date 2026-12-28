@@ -1,0 +1,1305 @@
+[
+  {
+    "markdown": "## <script>alert(1)</script>",
+    "toc": [
+      {
+        "id": "alert(1)",
+        "text": "alert(1)"
+      }
+    ]
+  },
+  {
+    "markdown": "## <h2>raw html</h2>",
+    "toc": [
+      {
+        "id": "raw-html",
+        "text": ""
+      },
+      {
+        "id": "raw-html-1",
+        "text": "raw html"
+      }
+    ]
+  },
+  {
+    "markdown": "## </h2> trailing",
+    "toc": [
+      {
+        "id": "trailing",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "## <!-- comment --> text",
+    "toc": [
+      {
+        "id": "text",
+        "text": " text"
+      }
+    ]
+  },
+  {
+    "markdown": "## Beta `` ` ``\n\nalpha100%*nested **strong** em*[x]()?!مرحبا\n\n- > ## <b>x</b> ![](i.png) ~~strike~~ a/b Ünïcödé\n\n> ## 👨‍👩‍👧‍👦 ![alt *em* `c`](i.png \"t\")\n\n>    #### (r) ( [x]()\n\n## \\\\ \t مرحبا 100% <b>x</b>  ",
+    "toc": [
+      {
+        "id": "beta-%60",
+        "text": "Beta `"
+      },
+      {
+        "id": "x-strike-a%2Fb-%C3%BCn%C3%AFc%C3%B6d%C3%A9",
+        "text": "x  strike a/b Ünïcödé"
+      },
+      {
+        "id": "%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6",
+        "text": "👨‍👩‍👧‍👦 "
+      },
+      {
+        "id": "%5C-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-100%25-x",
+        "text": "\\ \t مرحبا 100% x  "
+      }
+    ]
+  },
+  {
+    "markdown": "- > ## <br>​👨‍👩‍👧‍👦__strong__Betaمرحبا\n\n>    # \t&gt;(tm)` pad `é\n\n_em_ snake_case  \n`code`\n--\n\n>   ## **strong**",
+    "toc": [
+      {
+        "id": "%E2%80%8B%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6__strong__beta%D9%85%D8%B1%D8%AD%D8%A8%D8%A7",
+        "text": "​👨‍👩‍👧‍👦__strong__Betaمرحبا"
+      },
+      {
+        "id": "em-snake_casecode",
+        "text": "em snake_case\ncode"
+      },
+      {
+        "id": "strong",
+        "text": "strong"
+      }
+    ]
+  },
+  {
+    "markdown": "- ##### _em_​ \n\n1.   ##### אבג #\n\nمرحبا ` pad ` ![alt](i.png)\nمرحبا  \n`a  b`\n--\n\n   #### [a *b* `c`](u)\n\n## C++<script>alert(1)</script>",
+    "toc": [
+      {
+        "id": "%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-pad-%D9%85%D8%B1%D8%AD%D8%A8%D8%A7a-b",
+        "text": "مرحبا pad \nمرحبا\na  b"
+      },
+      {
+        "id": "c%2B%2Balert(1)",
+        "text": "C++alert(1)"
+      }
+    ]
+  },
+  {
+    "markdown": ">   <h2>raw</h2>    \n> مرحبا 　  \n> \"nested 'q' here\" x\n> ---\n\n    ### \n\n> 　 ![](i.png)\\\n> <\\\n> ` A  B\n> ---",
+    "toc": [
+      {
+        "id": "raw%D9%85%D8%B1%D8%AD%D8%A8%D8%A7-%E2%80%9Cnested-%E2%80%98q%E2%80%99-here%E2%80%9D-x",
+        "text": "  "
+      },
+      {
+        "id": "raw",
+        "text": "raw"
+      },
+      {
+        "id": "%3C%60-a-b",
+        "text": "　 \n<\n` A  B"
+      }
+    ]
+  },
+  {
+    "markdown": "## C#![](i.png)![](i.png)\n-  ## [](empty)<h2>raw</h2>A  B&copy;gamma delta>",
+    "toc": [
+      {
+        "id": "c%23",
+        "text": "C#"
+      },
+      {
+        "id": "rawa-b%C2%A9gamma-delta%3E",
+        "text": ""
+      },
+      {
+        "id": "raw",
+        "text": "raw"
+      }
+    ]
+  },
+  {
+    "markdown": "\n\n    ## 'single' _em_ [](empty)\n\n    ## &quot; >\n\n##### 👨‍👩‍👧‍👦 [ref]\n\n> ## `` ` ``` pad `***both***...![a&b](i<x>.png)\n\n- <h2 id=\"x\"> [x]() ``a`b``\\\n  ` gamma delta  \n  ....  \n  ---",
+    "toc": [
+      {
+        "id": "%60%60-%60%60%60-padboth%E2%80%A6",
+        "text": "`` ``` padboth…"
+      },
+      {
+        "id": "x",
+        "text": " [x]() ``a`b``\\\n` gamma delta  \n....  \n---"
+      }
+    ]
+  },
+  {
+    "markdown": "> ## mail@example.com\n\n## snake_case ... <h2 id=\"x\"> <h2 id=\"x\">",
+    "toc": [
+      {
+        "id": "mail%40example.com",
+        "text": "mail@example.com"
+      },
+      {
+        "id": "snake_case-%E2%80%A6",
+        "text": "snake_case … "
+      },
+      {
+        "id": "x",
+        "text": " "
+      },
+      {
+        "id": "x",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": " ## ]\n![](i.png)  \n` <b>x</b> Beta\\\n'\n-----\n",
+    "toc": [
+      {
+        "id": "%5D",
+        "text": "]"
+      },
+      {
+        "id": "%60-x-beta%E2%80%99",
+        "text": "\n` x Beta\n’"
+      }
+    ]
+  },
+  {
+    "markdown": "1. ## 100%\n\n- > ## <b>x</b>\n\n>     ##### ![](i.png) A  B مرحبا",
+    "toc": [
+      {
+        "id": "100%25",
+        "text": "100%"
+      },
+      {
+        "id": "x",
+        "text": "x"
+      }
+    ]
+  },
+  {
+    "markdown": "> ![alt](i.png)  \n> <h2 id=\"x\">\n> !\\\n> ===\n\n\\`\n__strong__ <b>x</b>\n--\n\n  ###### www.example.com ) ``a`b`` &#35; ![alt](i.png) ###\n\n- > ## ![a&b](i<x>.png) (tm) `` ` `` [t](http://x.com \"title\") (C)\n\n## a/b www.example.com 😀   \t <b>x</b>\n\n- #### [t](http://x.com \"title\") 日本語 __strong__ _em_",
+    "toc": [
+      {
+        "id": "x",
+        "text": "\n!\\\n===\n"
+      },
+      {
+        "id": "%60strong-x",
+        "text": "`\nstrong x"
+      },
+      {
+        "id": "%E2%84%A2-%60-t-%C2%A9",
+        "text": " ™ ` t ©"
+      },
+      {
+        "id": "a%2Fb-www.example.com-%F0%9F%98%80-x",
+        "text": "a/b www.example.com 😀   \t x"
+      }
+    ]
+  },
+  {
+    "markdown": "\\\n**strong**\n---\n## <br> &\n> 100%\n> --\n!!!!! &amp;\n1/2\n--\n## ![a&b](i<x>.png)`a  b`100%</h2> \n>   # (c) a.b",
+    "toc": [
+      {
+        "id": "strong",
+        "text": "\nstrong"
+      },
+      {
+        "id": "%26",
+        "text": " &"
+      },
+      {
+        "id": "100%25",
+        "text": "100%"
+      },
+      {
+        "id": "!!!-%261%2F2",
+        "text": "!!! &\n1/2"
+      },
+      {
+        "id": "a-b100%25",
+        "text": "a  b100%"
+      }
+    ]
+  },
+  {
+    "markdown": "## CamelCase 100% <h2 id=\"x\"> < 1/2\n\n```\n## אבג\n```\n\n    ## A  B C#\n\n<http://auto.link> ![alt *em* `c`](i.png \"t\") *em* <br> ``a`b`` ![alt *em* `c`](i.png \"t\") snake_case ) אבג\n\n😀 alpha  \n![a&b](i<x>.png) <b>x</b>  \n日本語 C#\n--\n\n    ##### A  B A  B    _em_",
+    "toc": [
+      {
+        "id": "camelcase-100%25-%3C-1%2F2",
+        "text": "CamelCase 100% "
+      },
+      {
+        "id": "x",
+        "text": " < 1/2"
+      },
+      {
+        "id": "%F0%9F%98%80-alpha-x%E6%97%A5%E6%9C%AC%E8%AA%9E-c%23",
+        "text": "😀 alpha\n x\n日本語 C#"
+      }
+    ]
+  },
+  {
+    "markdown": " ##### é<h2 id=\"x\">(c)\n\n1. <script>alert(1)</script>\n   __strong__ _\n   ---\n\n<div>\n\n```\n## (tm) &#0; ![a&b](i<x>.png)\n```\n\n- > Ünïcödé  \n  >  \n  > -----\n\n<!-- x -->",
+    "toc": [
+      {
+        "id": "x",
+        "text": "©"
+      },
+      {
+        "id": "strong-_",
+        "text": "strong _"
+      },
+      {
+        "id": "%C3%BCn%C3%AFc%C3%B6d%C3%A9",
+        "text": "Ünïcödé\n "
+      }
+    ]
+  },
+  {
+    "markdown": "    ## ![a&b](i<x>.png) *nested **strong** em*\n\n> `code` [t](http://x.com \"title\")\n> --\n\n1. ## אבג   <h2 id=\"x\"> *em*\n\n***",
+    "toc": [
+      {
+        "id": "code-t",
+        "text": "code t"
+      },
+      {
+        "id": "%D7%90%D7%91%D7%92-em",
+        "text": "אבג   "
+      },
+      {
+        "id": "x",
+        "text": " em"
+      }
+    ]
+  },
+  {
+    "markdown": "> <b>x</b>​\n> <br>\n> \n> -----\n\n> ##    \n\ngamma delta `a  b` \" ​ ! <h2 id=\"x\"> ![](i.png) snake_case\n\n1. ## ![alt *em* `c`](i.png \"t\") <script>alert(1)</script> gamma delta C++ *nested **strong** em*\n\n- ## ",
+    "toc": [
+      {
+        "id": "",
+        "text": "   "
+      },
+      {
+        "id": "x",
+        "text": "  snake_case\n\n\n alert(1) gamma delta C++ nested strong em\n\n\n\n\n\n\n\n"
+      },
+      {
+        "id": "alert(1)-gamma-delta-c%2B%2B-nested-strong-em",
+        "text": " alert(1) gamma delta C++ nested strong em"
+      },
+      {
+        "id": "-1",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Account</h2>",
+    "toc": [
+      {
+        "id": "account",
+        "text": "Account"
+      }
+    ]
+  },
+  {
+    "markdown": "\n\n<h2>Account</h2>\n\ntext",
+    "toc": [
+      {
+        "id": "account",
+        "text": "Account"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"custom\">Custom</h2>",
+    "toc": [
+      {
+        "id": "custom",
+        "text": "Custom"
+      }
+    ]
+  },
+  {
+    "markdown": "<H2>Upper</H2>",
+    "toc": [
+      {
+        "id": "upper",
+        "text": "Upper"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 class=\"a\" id=x>Unquoted</h2>",
+    "toc": [
+      {
+        "id": "x",
+        "text": "Unquoted"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"\">empty id</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "empty id"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2></h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>   </h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "   "
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id='single'>q</h2>",
+    "toc": [
+      {
+        "id": "single",
+        "text": "q"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 ID=\"UP\">case</h2>",
+    "toc": [
+      {
+        "id": "UP",
+        "text": "case"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 title=\"<h2>attr</h2>\">attr</h2>",
+    "toc": [
+      {
+        "id": "attr",
+        "text": "attr"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"a\" id=\"b\">dup attr</h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "dup attr"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2/>",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 />x",
+    "toc": [
+      {
+        "id": "x",
+        "text": "x"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2\nid=\"nl\"\n>newline attrs</h2>",
+    "toc": [
+      {
+        "id": "nl",
+        "text": "newline attrs"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Café &amp; Crème &#91;x] &nbsp; &bogus; &#0; &#xD800; &AMP &notit;</h2>",
+    "toc": [
+      {
+        "id": "caf%C3%A9-%26-cr%C3%A8me-%5Bx%5D-%26bogus%3B-%EF%BF%BD-%EF%BF%BD-%26-%C2%ACit%3B",
+        "text": "Café & Crème [x]   &bogus; � � & ¬it;"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>&nbsp;</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": " "
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>日本語 😀 👨‍👩‍👧‍👦</h2>",
+    "toc": [
+      {
+        "id": "%E6%97%A5%E6%9C%AC%E8%AA%9E-%F0%9F%98%80-%F0%9F%91%A8%E2%80%8D%F0%9F%91%A9%E2%80%8D%F0%9F%91%A7%E2%80%8D%F0%9F%91%A6",
+        "text": "日本語 😀 👨‍👩‍👧‍👦"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>A  B   C</h2>",
+    "toc": [
+      {
+        "id": "a-b-c",
+        "text": "A  B   C"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>100%</h2>\n\n<h2>100%25</h2>",
+    "toc": [
+      {
+        "id": "100%25",
+        "text": "100%"
+      },
+      {
+        "id": "100%2525",
+        "text": "100%25"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>C++</h2>\n\n<h2>C#</h2>",
+    "toc": [
+      {
+        "id": "c%2B%2B",
+        "text": "C++"
+      },
+      {
+        "id": "c%23",
+        "text": "C#"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>A <code>b</code> <em>c</em> <br> d <img src=\"x.png\" alt=\"alt\"></h2>",
+    "toc": [
+      {
+        "id": "a-b-c-d",
+        "text": "A b c  d "
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Multi\nline\n  text</h2>",
+    "toc": [
+      {
+        "id": "multi-line-text",
+        "text": "Multi\nline\n  text"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>tab\tsep</h2>",
+    "toc": [
+      {
+        "id": "tab-sep",
+        "text": "tab\tsep"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>\u0000 nul</h2>",
+    "toc": [
+      {
+        "id": "%EF%BF%BD-nul",
+        "text": "� nul"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>lone \ud800 high</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "lone \ud800 high"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>lone \udfff low</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "lone \udfff low"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Dup</h2>\n\n<h2>Dup</h2>\n\n<h2>Dup</h2>",
+    "toc": [
+      {
+        "id": "dup",
+        "text": "Dup"
+      },
+      {
+        "id": "dup-1",
+        "text": "Dup"
+      },
+      {
+        "id": "dup-2",
+        "text": "Dup"
+      }
+    ]
+  },
+  {
+    "markdown": "## Same\n\n<h2>Same</h2>",
+    "toc": [
+      {
+        "id": "same",
+        "text": "Same"
+      },
+      {
+        "id": "same-1",
+        "text": "Same"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Same</h2>\n\n## Same",
+    "toc": [
+      {
+        "id": "same-1",
+        "text": "Same"
+      },
+      {
+        "id": "same",
+        "text": "Same"
+      }
+    ]
+  },
+  {
+    "markdown": "### Same\n\n<h2>Same</h2>",
+    "toc": [
+      {
+        "id": "same-1",
+        "text": "Same"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Same</h2>\n\n### Same\n\n## Same",
+    "toc": [
+      {
+        "id": "same-2",
+        "text": "Same"
+      },
+      {
+        "id": "same-1",
+        "text": "Same"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"a-b\">x</h2>\n\n<h2>A B</h2>",
+    "toc": [
+      {
+        "id": "a-b",
+        "text": "x"
+      },
+      {
+        "id": "a-b-1",
+        "text": "A B"
+      }
+    ]
+  },
+  {
+    "markdown": "<div id=\"x\"></div>\n\n<h2>X</h2>",
+    "toc": [
+      {
+        "id": "x-1",
+        "text": "X"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>X</h2>\n\n<div id=\"x\"></div>",
+    "toc": [
+      {
+        "id": "x-1",
+        "text": "X"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"dup-1\">e</h2>\n\n<h2>Dup</h2>\n\n<h2>Dup</h2>",
+    "toc": [
+      {
+        "id": "dup-1",
+        "text": "e"
+      },
+      {
+        "id": "dup",
+        "text": "Dup"
+      },
+      {
+        "id": "dup-2",
+        "text": "Dup"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>Dup</h2>\n\n<h2>Dup 1</h2>\n\n<h2>Dup</h2>",
+    "toc": [
+      {
+        "id": "dup",
+        "text": "Dup"
+      },
+      {
+        "id": "dup-1",
+        "text": "Dup 1"
+      },
+      {
+        "id": "dup-2",
+        "text": "Dup"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2 id=\"same\">Same</h2>\n\n<h2 id=\"same\">Same</h2>\n\n<h2>Same</h2>",
+    "toc": [
+      {
+        "id": "same",
+        "text": "Same"
+      },
+      {
+        "id": "same",
+        "text": "Same"
+      },
+      {
+        "id": "same-1",
+        "text": "Same"
+      }
+    ]
+  },
+  {
+    "markdown": "## A\n## A\n<h2>A</h2>\n\n<h2>A</h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "A"
+      },
+      {
+        "id": "a-1",
+        "text": "A"
+      },
+      {
+        "id": "a-2",
+        "text": "A"
+      },
+      {
+        "id": "a-3",
+        "text": "A"
+      }
+    ]
+  },
+  {
+    "markdown": "# One\n\n<h2>Two</h2>\n\n### Three\n\n<h2>Four</h2>\n\n## Five",
+    "toc": [
+      {
+        "id": "two",
+        "text": "Two"
+      },
+      {
+        "id": "four",
+        "text": "Four"
+      },
+      {
+        "id": "five",
+        "text": "Five"
+      }
+    ]
+  },
+  {
+    "markdown": "<div><h2>In div</h2></div>",
+    "toc": [
+      {
+        "id": "in-div",
+        "text": "In div"
+      }
+    ]
+  },
+  {
+    "markdown": "<div>\n<h2>In div multi</h2>\n</div>",
+    "toc": [
+      {
+        "id": "in-div-multi",
+        "text": "In div multi"
+      }
+    ]
+  },
+  {
+    "markdown": "<table><tr><td><h2>in table</h2></td></tr></table>",
+    "toc": [
+      {
+        "id": "in-table",
+        "text": "in table"
+      }
+    ]
+  },
+  {
+    "markdown": "<table><h2>foster</h2></table>",
+    "toc": [
+      {
+        "id": "foster",
+        "text": "foster"
+      }
+    ]
+  },
+  {
+    "markdown": "<table>\n<h2>foster nl</h2>\n<tr><td>x</td></tr></table>",
+    "toc": [
+      {
+        "id": "foster-nl",
+        "text": "foster nl"
+      }
+    ]
+  },
+  {
+    "markdown": "<p><h2>p auto-close</h2>",
+    "toc": [
+      {
+        "id": "p-auto-close",
+        "text": "p auto-close"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><h2>nested</h2></h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": ""
+      },
+      {
+        "id": "nested",
+        "text": "nested"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>unclosed",
+    "toc": [
+      {
+        "id": "unclosed",
+        "text": "unclosed"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>unclosed\n\n## md after",
+    "toc": [
+      {
+        "id": "unclosed",
+        "text": "unclosed\n"
+      },
+      {
+        "id": "md-after",
+        "text": "md after"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>one<h3>two</h3></h2>",
+    "toc": [
+      {
+        "id": "one",
+        "text": "one"
+      }
+    ]
+  },
+  {
+    "markdown": "<ul><li><h2>li</h2></li></ul>",
+    "toc": [
+      {
+        "id": "li",
+        "text": "li"
+      }
+    ]
+  },
+  {
+    "markdown": "<blockquote><h2>bq</h2></blockquote>",
+    "toc": [
+      {
+        "id": "bq",
+        "text": "bq"
+      }
+    ]
+  },
+  {
+    "markdown": "> <h2>quoted html</h2>",
+    "toc": [
+      {
+        "id": "quoted-html",
+        "text": "quoted html"
+      }
+    ]
+  },
+  {
+    "markdown": "- <h2>list html</h2>",
+    "toc": [
+      {
+        "id": "list-html",
+        "text": "list html"
+      }
+    ]
+  },
+  {
+    "markdown": "1. <h2>ordered html</h2>",
+    "toc": [
+      {
+        "id": "ordered-html",
+        "text": "ordered html"
+      }
+    ]
+  },
+  {
+    "markdown": "- item\n\n  <h2>indented html</h2>",
+    "toc": [
+      {
+        "id": "indented-html",
+        "text": "indented html"
+      }
+    ]
+  },
+  {
+    "markdown": "    <h2>indented code</h2>",
+    "toc": []
+  },
+  {
+    "markdown": "```html\n<h2>fenced</h2>\n```",
+    "toc": []
+  },
+  {
+    "markdown": "`<h2>inline code</h2>`",
+    "toc": []
+  },
+  {
+    "markdown": "\\<h2>escaped</h2>",
+    "toc": []
+  },
+  {
+    "markdown": "text <h2>inline</h2> more",
+    "toc": [
+      {
+        "id": "inline",
+        "text": "inline"
+      }
+    ]
+  },
+  {
+    "markdown": "text\n<h2>after text no blank</h2>",
+    "toc": [
+      {
+        "id": "after-text-no-blank",
+        "text": "after text no blank"
+      }
+    ]
+  },
+  {
+    "markdown": "<span><h2>in span</h2></span>",
+    "toc": [
+      {
+        "id": "in-span",
+        "text": "in span"
+      }
+    ]
+  },
+  {
+    "markdown": "<a href=\"#\"><h2>in link</h2></a>",
+    "toc": [
+      {
+        "id": "in-link",
+        "text": "in link"
+      }
+    ]
+  },
+  {
+    "markdown": "<b><h2>in b</h2></b>",
+    "toc": [
+      {
+        "id": "in-b",
+        "text": "in b"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><a href=\"#x\">linked</a></h2>",
+    "toc": [
+      {
+        "id": "linked",
+        "text": "linked"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>*not em*</h2>",
+    "toc": [
+      {
+        "id": "*not-em*",
+        "text": "*not em*"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>\n\n*em*\n\n</h2>",
+    "toc": [
+      {
+        "id": "em",
+        "text": "\nem\n"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>a</h2>\n\nbetween\n\n<h2>b</h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      },
+      {
+        "id": "b",
+        "text": "b"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>a</h2><h2>b</h2><h2>c</h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      },
+      {
+        "id": "b",
+        "text": "b"
+      },
+      {
+        "id": "c",
+        "text": "c"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>a</h2> text <h2>b</h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      },
+      {
+        "id": "b",
+        "text": "b"
+      }
+    ]
+  },
+  {
+    "markdown": "<!-- <h2>commented</h2> -->",
+    "toc": []
+  },
+  {
+    "markdown": "<!--\n<h2>commented</h2>\n-->\n\n<h2>real</h2>",
+    "toc": [
+      {
+        "id": "real",
+        "text": "real"
+      }
+    ]
+  },
+  {
+    "markdown": "<pre><h2>in pre</h2></pre>",
+    "toc": [
+      {
+        "id": "in-pre",
+        "text": "in pre"
+      }
+    ]
+  },
+  {
+    "markdown": "<script><h2>s</h2></script>",
+    "toc": []
+  },
+  {
+    "markdown": "<style><h2>s</h2></style>",
+    "toc": []
+  },
+  {
+    "markdown": "<textarea><h2>t</h2></textarea>",
+    "toc": []
+  },
+  {
+    "markdown": "<template><h2>tpl</h2></template>",
+    "toc": [
+      {
+        "id": "tpl",
+        "text": "tpl"
+      }
+    ]
+  },
+  {
+    "markdown": "<noscript><h2>ns</h2></noscript>",
+    "toc": []
+  },
+  {
+    "markdown": "<svg><h2>svg</h2></svg>",
+    "toc": [
+      {
+        "id": "svg",
+        "text": "svg"
+      }
+    ]
+  },
+  {
+    "markdown": "<svg><foreignObject><h2>fo</h2></foreignObject></svg>",
+    "toc": [
+      {
+        "id": "fo",
+        "text": "fo"
+      }
+    ]
+  },
+  {
+    "markdown": "<math><h2>m</h2></math>",
+    "toc": [
+      {
+        "id": "m",
+        "text": "m"
+      }
+    ]
+  },
+  {
+    "markdown": "<![CDATA[ <h2>c</h2> ]]>",
+    "toc": []
+  },
+  {
+    "markdown": "<?php <h2>p</h2> ?>",
+    "toc": []
+  },
+  {
+    "markdown": "<iframe><h2>i</h2></iframe>",
+    "toc": []
+  },
+  {
+    "markdown": "<title><h2>t</h2></title>",
+    "toc": []
+  },
+  {
+    "markdown": "<xmp><h2>x</h2></xmp>",
+    "toc": []
+  },
+  {
+    "markdown": "<plaintext><h2>p</h2>",
+    "toc": []
+  },
+  {
+    "markdown": "<select><h2>sel</h2></select>",
+    "toc": []
+  },
+  {
+    "markdown": "<details><summary>s</summary><h2>d</h2></details>",
+    "toc": [
+      {
+        "id": "d",
+        "text": "d"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><script>alert(1)</script>t</h2>",
+    "toc": [
+      {
+        "id": "alert(1)t",
+        "text": "alert(1)t"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><style>.a{}</style>t</h2>",
+    "toc": [
+      {
+        "id": ".a%7B%7Dt",
+        "text": ".a{}t"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><!-- c -->t</h2>",
+    "toc": [
+      {
+        "id": "t",
+        "text": "t"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><noscript>n</noscript></h2>",
+    "toc": [
+      {
+        "id": "n",
+        "text": "n"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><template>tp</template>t</h2>",
+    "toc": [
+      {
+        "id": "tpt",
+        "text": "tpt"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><svg><title>st</title></svg>t</h2>",
+    "toc": [
+      {
+        "id": "stt",
+        "text": "stt"
+      }
+    ]
+  },
+  {
+    "markdown": "<!DOCTYPE html><html><head><title>t</title></head><body><h2>full doc</h2></body></html>",
+    "toc": [
+      {
+        "id": "full-doc",
+        "text": "full doc"
+      }
+    ]
+  },
+  {
+    "markdown": "<html><h2>no body</h2>",
+    "toc": [
+      {
+        "id": "no-body",
+        "text": "no body"
+      }
+    ]
+  },
+  {
+    "markdown": "<body><h2>body</h2>",
+    "toc": [
+      {
+        "id": "body",
+        "text": "body"
+      }
+    ]
+  },
+  {
+    "markdown": "<head><h2>head</h2>",
+    "toc": [
+      {
+        "id": "head",
+        "text": "head"
+      }
+    ]
+  },
+  {
+    "markdown": "</h2>stray close",
+    "toc": []
+  },
+  {
+    "markdown": "<h2>a</h2></h2></h2>",
+    "toc": [
+      {
+        "id": "a",
+        "text": "a"
+      }
+    ]
+  },
+  {
+    "markdown": "<b><h2>x</b>y</h2>",
+    "toc": [
+      {
+        "id": "xy",
+        "text": "xy"
+      }
+    ]
+  },
+  {
+    "markdown": "<b><i><h2>x</b>y</i></h2>",
+    "toc": [
+      {
+        "id": "xy",
+        "text": "xy"
+      }
+    ]
+  },
+  {
+    "markdown": "<a><h2>x<a>y</a></h2></a>",
+    "toc": [
+      {
+        "id": "xy",
+        "text": "xy"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><b>one</h2>two</b>",
+    "toc": [
+      {
+        "id": "one",
+        "text": "one"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b><b>x</h2>",
+    "toc": [
+      {
+        "id": "x",
+        "text": "x"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>lone \ud800</h2>\n\n<h2>ok</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "lone \ud800"
+      },
+      {
+        "id": "ok",
+        "text": "ok"
+      }
+    ]
+  },
+  {
+    "markdown": "<h2>é 😀 \ud83d</h2>",
+    "toc": [
+      {
+        "id": "",
+        "text": "é 😀 \ud83d"
+      }
+    ]
+  }
+]
